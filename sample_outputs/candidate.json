@@ -1,0 +1,61 @@
+{
+    "candidate_id": "1",
+    "candidate_name": "John Doe",
+    "emails": [
+        "jahnawi@gmail.com",
+        "john.doe@example.com"
+    ],
+    "phones": [
+        "+919876543210"
+    ],
+    "company": "Amazon",
+    "headline": "Software Development Engineer Intern",
+    "location": null,
+    "skills": [
+        "Python",
+        "Java",
+        "JavaScript",
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Express",
+        "SQL",
+        "Git",
+        "HTML",
+        "CSS"
+    ],
+    "education": [
+        "B.Tech in Computer Science"
+    ],
+    "experience": [
+        "Software Engineer",
+        "Interested in full-stack software development and building scalable applications.",
+        "Experience",
+        "Software Development Engineer Intern",
+        "- Built React components for internal dashboards."
+    ],
+    "provenance": {
+        "candidate_id": "csv",
+        "full_name": "resume",
+        "emails": "merged",
+        "phones": "merged",
+        "current_company": "csv",
+        "headline": "csv",
+        "location": "unknown",
+        "skills": "resume",
+        "education": "resume",
+        "experience": "resume"
+    },
+    "confidence": {
+        "candidate_id": 0.9,
+        "full_name": 0.95,
+        "emails": 0.92,
+        "phones": 0.92,
+        "current_company": 0.9,
+        "headline": 0.9,
+        "location": 0.0,
+        "skills": 0.95,
+        "education": 0.95,
+        "experience": 0.95
+    }
+}

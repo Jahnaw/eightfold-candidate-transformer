@@ -1,0 +1,47 @@
+{
+    "fields": [
+        {
+            "path": "candidate_id",
+            "from": "candidate_id"
+        },
+        {
+            "path": "candidate_name",
+            "from": "full_name"
+        },
+        {
+            "path": "emails",
+            "from": "emails"
+        },
+        {
+            "path": "phones",
+            "from": "phones"
+        },
+        {
+            "path": "company",
+            "from": "current_company"
+        },
+        {
+            "path": "headline",
+            "from": "headline"
+        },
+        {
+            "path": "location",
+            "from": "location"
+        },
+        {
+            "path": "skills",
+            "from": "skills"
+        },
+        {
+            "path": "education",
+            "from": "education"
+        },
+        {
+            "path": "experience",
+            "from": "experience"
+        }
+    ],
+
+    "include_provenance": true,
+    "include_confidence": true
+}
